@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">
+                <span class="logo-icon">☀</span>
+                <h2>Weather<span>Now</span></h2>
+            </div>
+
+            <p>Live Weather Dashboard</p>
+        </header>
+
+        <main>
+
+            <section class="welcome">
+                <h1>Weather Forecast</h1>
+                <p>Discover the weather conditions in your city.</p>
+            </section>
+
+            <!-- Search Section -->
+
+            <form id="weatherForm" class="search-box">
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                    maxlength="80"
+                >
+
+                <button type="submit" id="searchBtn">
+                    Search
+                </button>
+
+            </form>
+
+            <!-- Status -->
+
+            <div id="status" class="status" aria-live="polite"></div>
+
+            <!-- Current Weather -->
+
+            <section id="currentWeather" class="current-weather"></section>
+
+            <!-- Forecast -->
+
+            <section class="forecast-section">
+
+                <h2>5-Day Forecast</h2>
+
+                <div id="forecast" class="forecast-grid"></div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>WeatherNow © 2026 | Powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
